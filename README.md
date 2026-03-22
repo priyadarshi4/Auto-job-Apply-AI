@@ -6,6 +6,7 @@ AI powered by **Ollama** — your resume data never leaves your machine.
 
 ---
 
+
 ## 🆓 Why it's free
 
 | Before (OpenAI) | Now (Ollama) |
